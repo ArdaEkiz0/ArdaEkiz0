@@ -21,7 +21,7 @@ python · playwright · selenium · tkinter · sqlite · electron · git · vsco
 ```console
 arda@github ~ $ lang --top
 Rust         ███████████████████░   94%
-Python       █░░░░░░░░░░░░░░░░░░░    4%
+Python       █░░░░░░░░░░░░░░░░░░░    3%
 PowerShell   █░░░░░░░░░░░░░░░░░░░    2%
 Other        █░░░░░░░░░░░░░░░░░░░    1%
 ```
