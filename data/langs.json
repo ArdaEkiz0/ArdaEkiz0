@@ -1,10 +1,12 @@
 {
   "user": "ArdaEkiz0",
   "langs": {
-    "Python": 20901,
-    "Rust": 641472,
+    "Python": 40631,
+    "Rust": 642575,
     "PowerShell": 11909,
     "Inno Setup": 3142,
-    "JavaScript": 48945
+    "JavaScript": 115227,
+    "HTML": 12225,
+    "Shell": 1262
   }
 }
