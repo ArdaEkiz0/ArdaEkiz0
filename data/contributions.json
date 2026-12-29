@@ -1,7 +1,7 @@
 {
   "username": "ArdaEkiz0",
-  "total": 2703,
-  "current_streak": 14,
+  "total": 2708,
+  "current_streak": 15,
   "longest_streak": 68,
   "best_day": {
     "date": "2026-08-21",
@@ -21,7 +21,7 @@
     "2026-09": 296,
     "2026-10": 262,
     "2026-11": 891,
-    "2026-12": 676
+    "2026-12": 681
   },
   "days": [
     {
@@ -1851,7 +1851,12 @@
     },
     {
       "date": "2026-12-28",
-      "count": 7,
+      "count": 8,
+      "level": 1
+    },
+    {
+      "date": "2026-12-29",
+      "count": 4,
       "level": 1
     }
   ]
